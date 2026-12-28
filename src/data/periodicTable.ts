@@ -1,0 +1,32 @@
+import type { ElementData } from '../types/chemistry';
+
+export const ELEMENTS: ElementData[] = [
+  { z: 1, symbol: 'H', name: 'Hydrogen', pronunciation: 'hai-đrơ-giần', atomicMass: 1, category: 'nonmetal', period: 1, group: 'IA', valences: ['I'], commonRole: 'Khí nhẹ nhất, thành phần của nước (H2O) và các acid.' },
+  { z: 2, symbol: 'He', name: 'Helium', pronunciation: 'hi-li-ầm', atomicMass: 4, category: 'noble', period: 1, group: 'VIIIA', valences: ['0'], commonRole: 'Khí hiếm nhẹ, không cháy, dùng bơm bóng bay và khinh khí cầu.' },
+  { z: 3, symbol: 'Li', name: 'Lithium', pronunciation: 'li-thi-ầm', atomicMass: 7, category: 'metal', period: 2, group: 'IA', valences: ['I'], commonRole: 'Kim loại nhẹ nhất, dùng chế tạo pin sạc điện thoại và xe điện.' },
+  { z: 4, symbol: 'Be', name: 'Beryllium', pronunciation: 'bơ-ri-li-ầm', atomicMass: 9, category: 'metal', period: 2, group: 'IIA', valences: ['II'], commonRole: 'Kim loại nhẹ, cứng, dùng trong hợp kim hàng không vũ trụ.' },
+  { z: 5, symbol: 'B', name: 'Boron', pronunciation: 'bo-ron', atomicMass: 11, category: 'metalloid', period: 2, group: 'IIIA', valences: ['III'], commonRole: 'Á kim dùng sản xuất thủy tinh chịu nhiệt borosilicate.' },
+  { z: 6, symbol: 'C', name: 'Carbon', pronunciation: 'ca-bần', atomicMass: 12, category: 'nonmetal', period: 2, group: 'IVA', valences: ['II', 'IV'], commonRole: 'Nguyên tố nền tảng của mọi hợp chất hữu cơ, kim cương, than chì.' },
+  { z: 7, symbol: 'N', name: 'Nitrogen', pronunciation: 'nai-trơ-giần', atomicMass: 14, category: 'nonmetal', period: 2, group: 'VA', valences: ['III', 'V'], commonRole: 'Chiếm ~78% thể tích không khí, thành phần quan trọng của phân đạm và protein.' },
+  { z: 8, symbol: 'O', name: 'Oxygen', pronunciation: 'óc-xi-giần', atomicMass: 16, category: 'nonmetal', period: 2, group: 'VIA', valences: ['II'], commonRole: 'Chiếm ~21% không khí, duy trì sự sống và sự cháy.' },
+  { z: 9, symbol: 'F', name: 'Fluorine', pronunciation: 'flu-ơ-rin', atomicMass: 19, category: 'nonmetal', period: 2, group: 'VIIA', valences: ['I'], commonRole: 'Phi kim hoạt động mạnh nhất; hợp chất fluoride giúp bảo vệ men răng.' },
+  { z: 10, symbol: 'Ne', name: 'Neon', pronunciation: 'ni-on', atomicMass: 20, category: 'noble', period: 2, group: 'VIIIA', valences: ['0'], commonRole: 'Khí hiếm phát ánh sáng đỏ cam đặc trưng trong đèn quảng cáo.' },
+  { z: 11, symbol: 'Na', name: 'Sodium', pronunciation: 'sâu-đi-ầm', atomicMass: 23, category: 'metal', period: 3, group: 'IA', valences: ['I'], commonRole: 'Kim loại kiềm mềm, phản ứng mạnh với nước; thành phần của muối ăn NaCl.' },
+  { z: 12, symbol: 'Mg', name: 'Magnesium', pronunciation: 'méc-ni-zi-ầm', atomicMass: 24, category: 'metal', period: 3, group: 'IIA', valences: ['II'], commonRole: 'Kim loại nhẹ, cháy sáng chói trong không khí; có trong diệp lục cây xanh.' },
+  { z: 13, symbol: 'Al', name: 'Aluminium', pronunciation: 'a-lu-mi-ni-ầm', atomicMass: 27, category: 'metal', period: 3, group: 'IIIA', valences: ['III'], commonRole: 'Kim loại phổ biến nhất vỏ Trái Đất, nhẹ, bền, dùng làm vỏ máy bay, đồ gia dụng.' },
+  { z: 14, symbol: 'Si', name: 'Silicon', pronunciation: 'si-li-cần', atomicMass: 28, category: 'metalloid', period: 3, group: 'IVA', valences: ['IV'], commonRole: 'Vật liệu bán dẫn cốt lõi sản xuất chip máy tính và pin mặt trời.' },
+  { z: 15, symbol: 'P', name: 'Phosphorus', pronunciation: 'phốt-phơ-rớt', atomicMass: 31, category: 'nonmetal', period: 3, group: 'VA', valences: ['III', 'V'], commonRole: 'Thành phần của phân lân, que diêm và xương răng.' },
+  { z: 16, symbol: 'S', name: 'Sulfur', pronunciation: 'săn-phơ', atomicMass: 32, category: 'nonmetal', period: 3, group: 'VIA', valences: ['II', 'IV', 'VI'], commonRole: 'Chất rắn màu vàng, dùng sản xuất sulfuric acid (H2SO4) và lưu hóa cao su.' },
+  { z: 17, symbol: 'Cl', name: 'Chlorine', pronunciation: 'clo-rin', atomicMass: 35.5, category: 'nonmetal', period: 3, group: 'VIIA', valences: ['I'], commonRole: 'Khí màu vàng lục, dùng khử trùng nước sinh hoạt và sản xuất nhựa PVC.' },
+  { z: 18, symbol: 'Ar', name: 'Argon', pronunciation: 'a-gon', atomicMass: 40, category: 'noble', period: 3, group: 'VIIIA', valences: ['0'], commonRole: 'Khí hiếm chiếm ~0,9% không khí, dùng bơm vào bóng đèn sợi đốt.' },
+  { z: 19, symbol: 'K', name: 'Potassium', pronunciation: 'pơ-tát-si-ầm', atomicMass: 39, category: 'metal', period: 4, group: 'IA', valences: ['I'], commonRole: 'Kim loại kiềm rất hoạt động, thành phần chính của phân kali.' },
+  { z: 20, symbol: 'Ca', name: 'Calcium', pronunciation: 'can-xi-ầm', atomicMass: 40, category: 'metal', period: 4, group: 'IIA', valences: ['II'], commonRole: 'Có nhiều trong đá vôi (CaCO3), xương và răng.' },
+  // Common THCS transition & heavy elements
+  { z: 26, symbol: 'Fe', name: 'Iron', pronunciation: 'ai-ần', atomicMass: 56, category: 'metal', period: 4, group: 'VIIIB', valences: ['II', 'III'], commonRole: 'Kim loại quan trọng nhất trong xây dựng, sản xuất gang và thép.' },
+  { z: 29, symbol: 'Cu', name: 'Copper', pronunciation: 'cóp-pơ', atomicMass: 64, category: 'metal', period: 4, group: 'IB', valences: ['I', 'II'], commonRole: 'Kim loại màu đỏ, dẫn điện rất tốt, dùng làm lõi dây điện.' },
+  { z: 30, symbol: 'Zn', name: 'Zinc', pronunciation: 'dinh-c', atomicMass: 65, category: 'metal', period: 4, group: 'IIB', valences: ['II'], commonRole: 'Dùng mạ chống gỉ cho thép, chế tạo vỏ pin khô và điều chế khí H2.' },
+  { z: 35, symbol: 'Br', name: 'Bromine', pronunciation: 'brâu-min', atomicMass: 80, category: 'nonmetal', period: 4, group: 'VIIA', valences: ['I'], commonRole: 'Phi kim duy nhất ở thể lỏng (màu nâu đỏ) ở điều kiện thường; dùng nhận biết alkene.' },
+  { z: 47, symbol: 'Ag', name: 'Silver', pronunciation: 'siu-vơ', atomicMass: 108, category: 'metal', period: 5, group: 'IB', valences: ['I'], commonRole: 'Kim loại dẫn điện tốt nhất, không bị oxi hóa trong không khí; dùng tráng gương.' },
+  { z: 53, symbol: 'I', name: 'Iodine', pronunciation: 'ai-ơ-đin', atomicMass: 127, category: 'nonmetal', period: 5, group: 'VIIA', valences: ['I'], commonRole: 'Dung dịch iodine dùng làm thuốc thử nhận biết tinh bột (hóa xanh tím).' },
+  { z: 56, symbol: 'Ba', name: 'Barium', pronunciation: 'be-ri-ầm', atomicMass: 137, category: 'metal', period: 6, group: 'IIA', valences: ['II'], commonRole: 'Muối BaCl2 dùng nhận biết gốc sulfate (SO4) tạo kết tủa trắng BaSO4.' },
+];
